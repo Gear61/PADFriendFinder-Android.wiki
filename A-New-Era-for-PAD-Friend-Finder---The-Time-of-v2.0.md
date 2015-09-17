@@ -1,0 +1,7 @@
+PAD Friend Finder v1.0 (for Reddit) was more or less functional, but it left a lot to be desired. The entire interface was very bland, there was a lot of tech debt, and unfortunately, there were a few bugs as well. Since then, PAD Friend Finder has overgone a complete overhaul. Here are the differences between v1.0 and v2.0 with the reasoning behind each change:
+
+1. **The interface and navigation have been completely overhauled** - Starting off with the most obvious change, the main page now uses a navigation drawer to match the look and feel of modern-day Android app. There is also a floating action button, one of Google's tenets of their new-ish Material Design, to add monsters to your box.
+
+2. **The app now pulls the monster pool from the server** - Before, the monster pool was packaged in the app itself. This made the app very bloated and prevented us from pushing new monsters fast. Now, adding new monsters is literally a single line of code and the change is picked up by everybody's version of the app everywhere in seconds.
+
+3. **The form has been revamped for a smoother experience** - First of all, the form is now scrollable when the keyboard is open and the keyboards each have a next or done button based on their context. I consider these as bug fixes. Second, you can now max individual stats as opposed to only relying on hypermax for this functionality. Lastly, each field now has a header before it to tell you what it is. Before we relied on the input hint to tell you what the field was, but after you filled it out, it was gone and confusing.
