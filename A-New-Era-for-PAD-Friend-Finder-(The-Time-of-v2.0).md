@@ -1,0 +1,15 @@
+PAD Friend Finder v1.0 (for Reddit) was more or less functional, but it left a lot to be desired. The entire interface was very bland, there was a lot of tech debt, and unfortunately, there were a few bugs as well. Since then, PAD Friend Finder has overgone a complete overhaul. Here are the differences between v1.0 and v2.0 with the reasoning behind each change:
+
+1. **The interface and navigation have been completely overhauled** - Starting off with the most obvious change, the main page now uses a navigation drawer to match the look and feel of modern-day Android app. There is also a floating action button, one of Google's tenets of their new-ish Material Design, to add monsters to your box.
+
+2. **The app now pulls the monster pool from the server** - Before, the monster pool was packaged in the app itself. This made the app very bloated and prevented us from pushing new monsters fast. Now, adding new monsters is literally a single line of code and the change is picked up by everybody's version of the app everywhere in seconds.
+
+3. **The form has been revamped for a smoother experience** - First of all, the form is now scrollable when the keyboard is open and the keyboards each have a next or done button based on their context. I consider these as bug fixes. Second, you can now max individual stats as opposed to only relying on hypermax for this functionality. Lastly, each field now has a header before it to tell you what it is. Before we relied on the input hint to tell you what the field was, but after you filled it out, it was gone and confusing.
+
+4. **You can now browse monster boxes by PAD ID** - Pretty self-explanatory. There is now a page where you can type in an ID and see what monsters they have in our system. If you like their stuff, you can copy their PAD ID to clipboard or favorite them. Speaking of the latter...
+
+5. **Favoriting** - You can now favorite PAD IDs. By favoriting a PAD ID, you can see it from your favorites page and simply click on it to immediately check out their box. Also, by favoriting an ID, it will be hidden from your search results, because we assume you have friended this ID. In short, favoriting is our weird version of friending.
+
+6. **View monster box from search results** - Let's say you have very few friend spots left, so you gotta be picky. You main Light Kali and you searched for hypermaxed Light Kalis. However, you want to make sure that these guys have other leaders that you're interested in. Simply click on the monster box icon on the right of each search result to conveniently load that user's box. From there, make your decision to copy their ID and add them.
+
+7. **Settings** - You can now choose the monster picture of your favorite monster in app and set it as your avatar. You can also change your PAD ID in case you messed up entering it in when you first opened the app. 
