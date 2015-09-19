@@ -1,5 +1,3 @@
-.gif Demo of PAD Friend Finder 2.0: https://drive.google.com/file/d/0B7aQSEwQDCeBaG42OHl2dTh1SGM/view?usp=sharing
-
 PAD Friend Finder v1.0 (for Reddit) was more or less functional, but it left a **lot** to be desired. The entire interface was very bland, there was a lot of tech debt, and unfortunately, there were a few bugs as well. Since then, PAD Friend Finder has overgone a complete overhaul. Here are the differences between v1.0 and v2.0 with details behind each change:
 
 1. **The interface and navigation have been completely overhauled** - Starting off with the most obvious change, the main page now uses a navigation drawer to match the look and feel of modern-day Android apps. There is also a floating action button, one of Google's tenets of their new Material Design, to add monsters to your box. The navigation is infinitely smoother than it was before, and you can now do much, much more from the homepage. We also heavily incorporated [Font Awesome](https://fortawesome.github.io/Font-Awesome/cheatsheet/) to make the app richer and less bland.
@@ -17,3 +15,5 @@ PAD Friend Finder v1.0 (for Reddit) was more or less functional, but it left a *
 7. **View monster box from search results** - Let's say you have very few friend spots left, so you gotta be picky. You main Light Kali, so you have just searched for hypermaxed Light Kalis. However, you want to make sure that these guys have other leaders that you're interested in to get the most value from them as friends. Simply click on the monster box icon on the right of any search result to conveniently load that user's box. From there, make your decision to favorite them, copy their ID, or add them.
 
 8. **Settings** - You can now choose the monster picture of your favorite monster in app and set it as your avatar. You can also change your PAD ID in case you messed up entering it in when you first opened the app. Your user information (avatar and PAD ID) are also visible in the navigation drawer at the top, and you can click on those to open up their respective settings pages as a shortcut instead of going through the actual settings page.
+
+Demo of PAD Friend Finder 2.0: https://drive.google.com/file/d/0B7aQSEwQDCeBaG42OHl2dTh1SGM/view?usp=sharing
