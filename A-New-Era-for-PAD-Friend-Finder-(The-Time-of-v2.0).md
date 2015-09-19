@@ -16,4 +16,4 @@ PAD Friend Finder v1.0 (for Reddit) was more or less functional, but it left a *
 
 8. **Settings** - You can now choose the monster picture of your favorite monster in app and set it as your avatar. You can also change your PAD ID in case you messed up entering it in when you first opened the app. Your user information (avatar and PAD ID) are also visible in the navigation drawer at the top, and you can click on those to open up their respective settings pages as a shortcut instead of going through the actual settings page.
 
-[https://drive.google.com/file/d/0B7aQSEwQDCeBaG42OHl2dTh1SGM/view?usp=sharing](Demo of PAD Friend Finder 2.0)
+[Demo of PAD Friend Finder 2.0](.gif Demo of PAD Friend Finder 2.0: https://drive.google.com/file/d/0B7aQSEwQDCeBaG42OHl2dTh1SGM/view?usp=sharing)
